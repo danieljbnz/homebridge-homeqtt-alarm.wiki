@@ -1,0 +1,1 @@
+[Readme](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/README.md)
