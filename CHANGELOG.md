@@ -1,0 +1,1 @@
+See [Changelog](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/CHANGELOG.md) in the master repo.
