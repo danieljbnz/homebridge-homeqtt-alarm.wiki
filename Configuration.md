@@ -1,7 +1,7 @@
 ## Config UI X Configuration
 Once the plugin is installed you will be presented with the settings page to populate. This should be self explanatory however there is a table below explaining the fields.
 
-![Homebridge_Settings](https://raw.githubusercontent.com/nzbullet/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true?raw=true)
+![Homebridge_Settings](https://raw.githubusercontent.com/nzbullet/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true)
 
 | Settings Option             | config.json Value                | Required | Description                                                               | Type     | Default / Example Value  |
 |-----------------------------|----------------------------------|:--------:|---------------------------------------------------------------------------|:--------:|--------------------------|
