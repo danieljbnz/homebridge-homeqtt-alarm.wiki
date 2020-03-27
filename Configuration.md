@@ -1,7 +1,7 @@
 ## Config UI X Configuration
 Once the plugin is installed you will be presented with the settings page to populate. This should be self explanatory however there is a table below explaining the fields.
 
-![Homebridge_Settings](https://raw.githubusercontent.com/nzbullet/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true)
+![Homebridge_Settings](https://raw.githubusercontent.com/nzbullet/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true?raw=true)
 
 | Settings Option             | config.json Value                | Required | Description                                                               | Type     | Default / Example Value  |
 |-----------------------------|----------------------------------|:--------:|---------------------------------------------------------------------------|:--------:|--------------------------|
@@ -90,4 +90,4 @@ If you are configuring the system manually you need to add an accessory block to
 ```
 Add more **sensors** and **keyfobs** (max 4) as required.
 
-This is a basic example. For a fully populated example see the [example-config.json](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/example-config.json)
+This is a basic example. For a fully populated example see the [example-config.json](../../blob/master/example-config.json)
