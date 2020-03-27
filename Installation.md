@@ -12,4 +12,4 @@ There are two methods to this madness...
 ## Manual Installation via CLI
 1. Drink a lot of coffee
 2. From CLI: `npm install -g homebridge-homeqtt-alarm` (note: you may need to use `sudo`)
-3. [Configure](/wiki/Configuration#manual-configuration) MQTT, Alarm Topics, Alarm Settings, Sensors, Keyfob and Siren
+3. [Configure](wiki/Configuration#manual-configuration) MQTT, Alarm Topics, Alarm Settings, Sensors, Keyfob and Siren
