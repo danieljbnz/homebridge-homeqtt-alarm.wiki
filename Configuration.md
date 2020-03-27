@@ -90,4 +90,4 @@ If you are configuring the system manually you need to add an accessory block to
 ```
 Add more **sensors** and **keyfobs** (max 4) as required.
 
-This is a basic example. For a fully populated example see the [example-config.json](../../blob/master/example-config.json)
+This is a basic example. For a fully populated example see the [example-config.json](../blob/master/example-config.json)
