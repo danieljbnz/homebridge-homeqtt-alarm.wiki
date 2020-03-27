@@ -1,0 +1,1 @@
+See [Example Config](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/example-config.json) in the master repo
