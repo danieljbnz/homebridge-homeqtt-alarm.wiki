@@ -1,4 +1,3 @@
-## Config UI X Configuration
 Once the plugin is installed you will be presented with the settings page to populate. This should be self explanatory however there is a table below explaining the fields.
 
 ![Homebridge_Settings](../media/homebridge_settings.png?raw=true)
