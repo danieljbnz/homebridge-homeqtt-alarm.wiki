@@ -1,1 +1,1 @@
-See [README.md](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/README.md) in master repo.
+See [README.md](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/README.md) in the master repo.
