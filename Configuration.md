@@ -1,7 +1,7 @@
 ## Config UI X Configuration
 Once the plugin is installed you will be presented with the settings page to populate. This should be self explanatory however there is a table below explaining the fields.
 
-![Homebridge_Settings](https://raw.githubusercontent.com/nzbullet/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true)
+![Homebridge_Settings](https://raw.githubusercontent.com/danieljbnz/homebridge-homeqtt-alarm/master/media/homebridge_settings.png?raw=true)
 
 | Settings Option             | config.json Value                | Required | Description                                                               | Type     | Default / Example Value  |
 |-----------------------------|----------------------------------|:--------:|---------------------------------------------------------------------------|:--------:|--------------------------|
@@ -16,6 +16,8 @@ Once the plugin is installed you will be presented with the settings page to pop
 | Stay Arm                    | alarmSettings/stayArm            | No       | Used when the home is occupied and residents are active                   | Boolean  | true / false             |
 | Away Arm                    | alarmSettings/awayArm            | No       | Used when the home is unoccupied                                          | Boolean  | true / false             |
 | Night Arm                   | alarmSettings/nightArm           | No       | Used when the home is occupied and residents are sleeping                 | Boolean  | true / false             |
+| Arm Delay					| alarmDelay/armDelay				| No 		| Set the timeout (in seconds) before the alarm arms. Note: only works when setting remotely | Integer | 0 					| 
+| Trigger Delay					| alarmDelay/triggerDelay				| No 		| Set the timeout (in seconds) before the alarm triggers.				 | Integer | 0 					| 
 | Sensor Type                 | sensor/sensorType                | Yes      | Type of sensor                                                            | Dropdown | PIR / Contact Sensor     |
 | Sensor Location             | sensor/location                  | Yes      | Location of the sensor                                                    | String   | Front Door               |
 | Sensor MQTT Code            | sensor/MQTTCode                  | Yes      | Code sent to MQTT Server from sensor                                      | String   | 12345C                   |
@@ -57,6 +59,10 @@ If you are configuring the system manually you need to add an accessory block to
             "nightArm": true
         }
     },
+    "alarmDelay": {
+        "armDelay": 0,
+        "triggerDelay": 0
+    },
     "sensor": [
         {
             "sensorType": "",
@@ -76,7 +82,7 @@ If you are configuring the system manually you need to add an accessory block to
             "buttons": [
                 {
                     "enabled": false,
-                    "alarmState": integer,
+                    "alarmState": 0,
                     "MQTTCode": "",
                     "rfkeyTopic": ""
                 }
